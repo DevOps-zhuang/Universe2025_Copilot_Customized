@@ -43,11 +43,12 @@ This isn't just another demo app - it's a carefully crafted showcase that demons
       - Use the `Gear` icon in the GitHub Copilot Chat window to select the `Modes` internal prompt.
          
          **Hint: Sample Chat Mode:**
-         ```yaml
+         ```markdown
+         ---
          tools: ['search', 'githubRepo', 'todos', 'github/create_pull_request_with_copilot']
          description: Explore implementation ideas
          model: Claude Sonnet 4
-
+         ---
          Your goal is to creatively explore an idea and implement potential solutions.
 
          FIRST deeply research (using search tools, run in parallel as much as possible) the problem and solution space for the given idea.
