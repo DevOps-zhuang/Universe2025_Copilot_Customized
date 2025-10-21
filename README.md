@@ -37,12 +37,12 @@ This isn't just another demo app - it's a carefully crafted showcase that demons
       - How does your response compare to before?
    - Review Existing GitHub Copilot Prompt files to learn about how they can help speed up your workflow.  Execute one if you'd like.
 
-2. **GUIDED HANDS-ON: Create a Chat Mode**
+2. **GUIDED HANDS-ON: Create a Custom Agent (Chat Mode)**
    This activity will be performed together as a group.
-   - Have Copilot Create a Custom Chat Mode using **Agent Mode**
+   - Have Copilot Create a Custom Agent (Chat Mode) using **Agent Mode**
       - Use the `Gear` icon in the GitHub Copilot Chat window to select the `Modes` internal prompt.
          
-         **Hint: Sample Chat Mode:**
+         **Hint: Sample Custom Agent:**
          ```markdown
          ---
          tools: ['search', 'githubRepo', 'todos', 'github/create_pull_request_with_copilot']
