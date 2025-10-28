@@ -22,12 +22,14 @@ This isn't just another demo app - it's a carefully crafted showcase that demons
 
 1. **GUIDED HANDS-ON: Create Custom Instructions and a Custom Prompt File**
    This activity will be performed together as a group.
-   - Use GitHub Copilot Ask Mode and Agent to ask Copilot about the API of the project or any other question about your repo and run the project to see it live.  
-      - Sample Prompt: `Please give me details about the API of this project and deploy it so I can see it live.`
+   - Use GitHub Copilot Ask Mode and Agent to ask Copilot about the API of the project or any other question about your repo and run the project to see it live.
+      - Sample Prompt: `Please give me details about the API of this project.`
       - Sample Prompt: `Are there any core features missing in my project?`
-      - Bonus: `Explain the database operations with mermaid`
-   - Use GitHub Copilot Internal Prompting to update the custom instructions for the OctoCAT Supply project.
-      - Use the `Gear` icon in the GitHub Copilot Chat window to select the `Generate Agent Instructions` internal prompt. 
+   - Use Agent mode to have GitHub Copilot build and deploy the existing implementation of the Supply Chain store.
+      - Sample Prompt: `Please build and run my project so that I can see its existing state.`
+         - Review the existing store. 
+   - Use GitHub Copilot to update or create the custom instructions for the OctoCAT Supply project.
+      - Use the `Gear` icon in the GitHub Copilot Chat window to select the `Generate Agent Instructions`  prompt. 
          - Create a generic (project wide) GitHub Copilot Instructions file.
             - Hint: This file should be in the base directory of the `.github` folder and have the name `copilot-instructions.md`.
          - Create an API specific GitHub Copilot Instructions file using the same process as before.
@@ -36,33 +38,14 @@ This isn't just another demo app - it's a carefully crafted showcase that demons
    - Ask GitHub Copilot questions about your project and discover the use of the `Custom Instructions` files that have been created. 
       - How does your response compare to before?
    - Review Existing GitHub Copilot Prompt files to learn about how they can help speed up your workflow.  Execute one if you'd like.
-
-2. **GUIDED HANDS-ON: Create a Custom Agent (Chat Mode)**
+---
+2. **GUIDED HANDS-ON: Review a Custom Agent (Chat Mode) and how to creat one**
    This activity will be performed together as a group.
-   - Have Copilot Create a Custom Agent (Chat Mode) using **Agent Mode**
-      - Use the `Gear` icon in the GitHub Copilot Chat window to select the `Modes` internal prompt.
-         
-         **Hint: Sample Custom Agent:**
-         ```markdown
-         ---
-         tools: ['search', 'githubRepo', 'todos', 'github/create_pull_request_with_copilot']
-         description: Explore implementation ideas
-         model: Claude Sonnet 4
-         ---
-         Your goal is to creatively explore an idea and implement potential solutions.
-
-         FIRST deeply research (using search tools, run in parallel as much as possible) the problem and solution space for the given idea.
-
-         THEN implement the solutions in this codebase in collaboration with coding agent. For each variation, call GitHub's `create_pull_request_with_copilot`. Focus on handing over the implementation details, Copilot coding agent will handle the step by step implementation. Start this step by creating a todo list for all variations, then work through each variation systematically.
-
-         Pause.
-         ```
-
+   - Review the Copilot Custom Agent (Chat Mode) in the `.github/chatmodes`.
+   - Create a Custom Agent (Chat Mode) for the OctoCAT Supply project if you would like. 
 ---
-### 🛑 If you were unable to complete steps 1 & 2, please merge `Phase_1` branch into `main` to proceed 🛑 ###
----
-3. **Requirements Specifications and Agentic Implementation**
-   - Use previously developed `custom chat mode` to define features and create an implementation plan
+3. **Requirements Specifications and Agentic Implementation** 
+   - Use previously reviewed `custom chat mode` to define features and create an implementation plan
       - Use the /docs/design/MonaFigurine.png file (found in ./docs/design) to create a new product offering on the website.
           - Sample Prompt: `Using the design in the ./docs/design/MonaFigurine.png file, create an a new product offering to the OctoCAT Supply website.  Price is $32.99, SKU is MONA-001, and description is "A beautiful handcrafted figurine inspired by the Mona Lisa."`
       - Generate UI components from design mockups (using Copilot Vision) and Generated Implementation Plan.
