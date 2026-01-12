@@ -41,7 +41,7 @@ This isn't just another demo app - it's a carefully crafted showcase that demons
 ---
 2. **GUIDED HANDS-ON: Review a Custom Agent (Chat Mode) and how to creat one**
    This activity will be performed together as a group.
-   - Review the Copilot Custom Agent (Chat Mode) in the `.github/chatmodes`.
+   - Review the Copilot Custom Agent (Chat Mode) in the `.github/agents`.
    - Create a Custom Agent (Chat Mode) for the OctoCAT Supply project if you would like. 
 ---
 3. **Requirements Specifications and Agentic Implementation** 
