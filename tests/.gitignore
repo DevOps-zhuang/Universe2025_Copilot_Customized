@@ -1,0 +1,10 @@
+# Playwright test results
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# Screenshots (可选：如果想提交截图，删除这行)
+# /tests/screenshots/
+
+# Videos
+*.webm

@@ -1,5 +1,5 @@
 ---
-tools: ['search', 'github/*', 'playwright/*', 'githubRepo', 'todos']
+tools: ['execute', 'read/readFile', 'agent', 'edit', 'search', 'web/githubRepo', 'playwright/*', 'github/*', 'todo']
 description: Explore implementation ideas
 model: Claude Sonnet 4.5
 ---

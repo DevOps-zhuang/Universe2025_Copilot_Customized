@@ -151,4 +151,9 @@ router.delete('/:id', (req, res) => {
     }
 });
 
+// Add reset function for testing
+export function resetSuppliers() {
+  suppliers = [...seedSuppliers];
+}
+
 export default router;
